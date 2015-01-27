@@ -6,4 +6,3 @@
 * Java Agent to perform configurable load time class instrumentation.
 
 
-Got a request ? [File a ticket !](https://github.com/nickman/tsdb-csf/issues)
