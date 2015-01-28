@@ -5,7 +5,7 @@ And as always, need a new one ? dispute the default value ? [File a ticket !](ht
 ### CSF Configuration Properties
 
 | Property Name | Default Value | Description | 
-| ------------- | ------------- | ----------- |
+| -------------------- | ------------- | -------------------------------------------------------- |
 | tsdb.heartbeat.metric | heartbeat | The metric prefix for the hearbeat metric. |
 | tsdb.heartbeat.period | 5 | The frequency of the heartbeat mertric transmission in seconds. |
 | tsdb.heartbeat.value | 100 | The value of the heartbeat metric assuming everything is A-OK. |
